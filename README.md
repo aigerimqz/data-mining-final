@@ -19,6 +19,11 @@ The dataset has about 114000 tracks with audio features ("danceability", "energy
 
 The dataset is included in this repository as "dataset.csv".
 
+## Report and presentation
+
+- Report: "report.pdf" (in this repository)
+- Presentation: "presentation.pdf" (in this repository), online version: https://canva.link/b1ab63v1wh9j72v
+
 ## Repository structure
 
 | File / folder | Description |
@@ -28,6 +33,8 @@ The dataset is included in this repository as "dataset.csv".
 | features.csv | Dataset after feature engineering (output of Part 2) |
 | clean.csv | Dataset after preprocessing (output of Part 1) |
 | final_model.pkl | Saved final model (Gradient Boosting pipeline) |
+| report.pdf | Final project report |
+| presentation.pdf | Presentation slides for the defense |
 | figures/ | All figures used in the report and presentation |
 | requirements.txt | Python libraries needed to run the notebook |
 | README.md | This file |
