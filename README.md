@@ -26,10 +26,12 @@ The dataset is included in this repository as "dataset.csv".
 | jupyter_nb.ipynb | Main notebook with all three parts of the project |
 | dataset.csv | Original dataset from Kaggle |
 | features.csv | Dataset after feature engineering (output of Part 2) |
+| clean.csv | Dataset after preprocessing (output of Part 1) |
 | final_model.pkl | Saved final model (Gradient Boosting pipeline) |
 | figures/ | All figures used in the report and presentation |
 | requirements.txt | Python libraries needed to run the notebook |
 | README.md | This file |
+
 
 ## Notebook structure
 
@@ -50,6 +52,7 @@ The dataset is included in this repository as "dataset.csv".
    jupyter notebook jupyter_nb.ipynb
    ```
 5. Run all cells from top to bottom (Kernel > Restart & Run All).
+6. The notebook saves the figures to the project folder. Copies of all figures are in "figures/".
 
 ## Results
 
