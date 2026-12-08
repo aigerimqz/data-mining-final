@@ -27,6 +27,7 @@ The dataset is included in this repository as "dataset.csv".
 | dataset.csv | Original dataset from Kaggle |
 | features.csv | Dataset after feature engineering (output of Part 2) |
 | final_model.pkl | Saved final model (Gradient Boosting pipeline) |
+| figures/ | All figures used in the report and presentation |
 | requirements.txt | Python libraries needed to run the notebook |
 | README.md | This file |
 
